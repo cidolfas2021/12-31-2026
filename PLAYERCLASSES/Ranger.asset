@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89dc4b521e13aee4c83d6f90e77f35f3, type: 3}
+  m_Name: Ranger
+  m_EditorClassIdentifier: uMMORPG::PlayerClassData
+  classType: 4
+  className: Ranger
+  description: Masters of ranged warfare and wilderness survival. Rangers are deadly
+    marksmen who never miss their target, wielding bows, crossbows, and firearms
+    with unmatched precision. They excel at keeping enemies at bay with devastating
+    long-range attacks while utilizing traps and tactical positioning to control
+    the battlefield.
+  lore: Elite sharpshooters trained in the harshest conditions, Rangers combine ancient
+    archery techniques with modern firearms mastery. They operate alone behind enemy
+    lines, turning every vantage point into a killing field. Silent, patient, and
+    absolutely lethal.
+  classIcon: {fileID: 21300000, guid: 691bd26541fc34805b9452d7b193be9e, type: 3}
+  classColor: {r: 0.5568628, g: 0.2632439, b: 0, a: 1}
+  allowedWeapons: 090000000a0000000c000000
+  startingSkills:
+  - {fileID: 11400000, guid: cff94638c4b06b04abb6eae6433430a1, type: 2}
+  - {fileID: 11400000, guid: a870c1e51a06a164293da3e958018678, type: 2}
+  - {fileID: 11400000, guid: c55ec95378927804babd907cd23c60be, type: 2}
+  - {fileID: 11400000, guid: 3850d98354b837e4096bcfb1f8607994, type: 2}
+  - {fileID: 11400000, guid: d8e7eaf27794b4382977cb2cef976a83, type: 2}
+  - {fileID: 11400000, guid: c22f7431e462ead409eeaf1c5c51cb02, type: 2}
+  - {fileID: 11400000, guid: 10aaf0eabac2dbf41b55797ff089520e, type: 2}
+  - {fileID: 11400000, guid: 31a2b757a3e51c045a1e8327d9cd9745, type: 2}
+  - {fileID: 11400000, guid: 996aca240b5170a44a6042cdd3761243, type: 2}
+  baseHealth: 150
+  baseMana: 0
+  baseStrength: 10
+  baseIntelligence: 5
+  baseDexterity: 5
+  healthPerLevel: 20
+  manaPerLevel: 5
+  strengthPerLevel: 2
+  intelligencePerLevel: 0.5
+  dexterityPerLevel: 1
+  allowedArmors: 0200000003000000
+  classSkills: []
+  classSpecificModel: {fileID: 0}
+  classAnimator: {fileID: 0}

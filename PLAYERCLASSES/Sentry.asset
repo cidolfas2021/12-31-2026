@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89dc4b521e13aee4c83d6f90e77f35f3, type: 3}
+  m_Name: Sentry
+  m_EditorClassIdentifier: uMMORPG::PlayerClassData
+  classType: 8
+  className: Sentry
+  description: The Sentry is a shield-bound weapon specialist who dominates the battlefield
+    through relentless pressure and unyielding defense. Wielding swords, axes, daggers,
+    maces, and Dreadblades alongside a shield, Sentries specialize in thrown-weapon
+    combat, striking enemies from afar with lethal accuracy before closing in behind
+    impenetrable defenses.
+  lore: "When wars shifted from steel to sorcery, armies learned too late that armor
+    alone could not stop spells. Shields shattered, formations collapsed, and mages
+    dictated the flow of battle. In response, the first Sentries were forged\u2014not
+    trained."
+  classIcon: {fileID: 21300000, guid: fca1f7941e15f4479b584d2a1c05fc0c, type: 3}
+  classColor: {r: 0, g: 0.4056604, b: 0.00554343, a: 1}
+  allowedWeapons: 020000000300000004000000060000001100000007000000
+  startingSkills:
+  - {fileID: 11400000, guid: 95197fbcc854242419bdda97dc449063, type: 2}
+  - {fileID: 11400000, guid: 25c99eb6f4d4f384592681fcc9c87145, type: 2}
+  - {fileID: 11400000, guid: f58403931f49e704eb2287aec0826772, type: 2}
+  - {fileID: 11400000, guid: 71566e94ebdb3c54d9831f4216b6b5a7, type: 2}
+  - {fileID: 11400000, guid: 62208a3bfe0350c4893633d32e9c5926, type: 2}
+  - {fileID: 11400000, guid: 4b19a1b6f1498324993c14a95efe9731, type: 2}
+  baseHealth: 200
+  baseMana: 0
+  baseStrength: 10
+  baseIntelligence: 5
+  baseDexterity: 5
+  healthPerLevel: 20
+  manaPerLevel: 5
+  strengthPerLevel: 2
+  intelligencePerLevel: 0.5
+  dexterityPerLevel: 1
+  allowedArmors: 0300000004000000
+  classSkills: []
+  classSpecificModel: {fileID: 0}
+  classAnimator: {fileID: 0}

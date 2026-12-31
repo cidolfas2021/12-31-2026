@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89dc4b521e13aee4c83d6f90e77f35f3, type: 3}
+  m_Name: Redeemer
+  m_EditorClassIdentifier: uMMORPG::PlayerClassData
+  classType: 6
+  className: Redeemer
+  description: "The Redeemer is a battle-hardened healer who stands unbroken at the
+    heart of the fray. Clad in any armor they deem necessary, Redeemers wield maces,
+    shields, tomes, staves, and wands to defend allies and turn suffering into salvation.
+    Their power is not drawn from passive prayer, but from conviction\u2014each strike,
+    ward, and blessing is an act of will against chaos and despair."
+  lore: "Long ago, when the world fractured under war and heresy, the Redeemers were
+    born from failure\u2014not triumph. They were once judges, medics, and soldiers
+    who witnessed entire armies collapse despite flawless strategy and unshakable
+    faith. In those ruins, they learned a brutal truth: mercy without strength is
+    meaningless."
+  classIcon: {fileID: 21300000, guid: f5dde84fcce6a45eab1c52e9a8252f70, type: 3}
+  classColor: {r: 1, g: 0.82385063, b: 0, a: 1}
+  allowedWeapons: 04000000080000000b0000000d00000007000000
+  startingSkills:
+  - {fileID: 11400000, guid: bd4d7beb2c011a34c8051ef2857a38eb, type: 2}
+  - {fileID: 11400000, guid: 77d6d092d0a8c45a2aec83e9196a2b47, type: 2}
+  - {fileID: 11400000, guid: 073a4171553974a489a856df15a164ce, type: 2}
+  - {fileID: 11400000, guid: 9587b8a82e22d43b8bd7bb864cb18964, type: 2}
+  - {fileID: 11400000, guid: 79b445cb027e245b8ba286ee1a52d44c, type: 2}
+  - {fileID: 11400000, guid: 2b4dfccc22d5dad4bb2b94240182307e, type: 2}
+  - {fileID: 11400000, guid: d5e6757d1b3c1314abf411827b10296b, type: 2}
+  - {fileID: 11400000, guid: 28db4bfba8d66c84eadec0c0fa75afdb, type: 2}
+  baseHealth: 100
+  baseMana: 100
+  baseStrength: 10
+  baseIntelligence: 5
+  baseDexterity: 5
+  healthPerLevel: 20
+  manaPerLevel: 5
+  strengthPerLevel: 2
+  intelligencePerLevel: 0.5
+  dexterityPerLevel: 1
+  allowedArmors: 01000000020000000300000004000000
+  classSkills: []
+  classSpecificModel: {fileID: 0}
+  classAnimator: {fileID: 0}
